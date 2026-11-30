@@ -19,5 +19,17 @@ oprettet: 2026-11-03
 - Jakobsen, Abbott & Robson 1992. *External hyphae of vesicular-arbuscular mycorrhizal fungi associated with Trifolium subterraneum L. 1. Spread of hyphae and phosphorus inflow into roots.* New Phytologist 120: 371–380. https://orbit.dtu.dk/en/publications/external-hyphae-of-vesicular-arbuscular-mycorrhizal-fungi-associa/
 - Miller, Reinhardt & Jastrow 1995. *External hyphal production of vesicular-arbuscular mycorrhizal fungi in pasture and tallgrass prairie communities.* Oecologia 103: 17–23. https://link.springer.com/doi/10.1007/BF00328420
 - Smith, Jakobsen, Grønlund & Smith 2011. *Roles of arbuscular mycorrhizas in plant phosphorus nutrition.* Plant Physiology 156: 1050–1057. https://pmc.ncbi.nlm.nih.gov/articles/PMC3135927
+- Cavagnaro 2008. *The role of arbuscular mycorrhizas in improving plant zinc nutrition under low soil zinc concentrations: a review.* Plant and Soil 304: 315–325. https://www.doi.org/10.1007/S11104-008-9559-7
+- Ryan, McInerney, Record & Angus 2008. *Zinc bioavailability in wheat grain in relation to phosphorus fertiliser, crop sequence and mycorrhizal fungi.* Journal of the Science of Food and Agriculture 88(7): 1208–1216. https://zendy.io/title/10.1002/jsfa.3200
+- Watts-Williams, Smith, McLaughlin, Patti & Cavagnaro 2015. *How important is the mycorrhizal pathway for plant Zn uptake?* Plant and Soil 390: 157–166. https://link.springer.com/article/10.1007/s11104-014-2374-4
+- FAO 2015. Plakat *Soil – the foundation of nutrition*, Det Internationale Jordår. https://www.fao.org/soils-2015/
+- Mississippi State University Extension. *Manure Management in Commercial Layer Operations: Environmental Concerns* (P3724). https://extension.msstate.edu/publications/manure-management-commercial-layer-operations-environmental-concerns
+- University of Missouri Extension. G9182, om fosforophobning ved gødskning med husdyrgødning efter kvælstofbehov. https://extension.missouri.edu/publications/g9182
+- Virginia Tech Extension 442-310. Syvårigt forsøg med kvælstof- og fosforbaseret gødskning med fjerkrægødning. https://www.pubs.ext.vt.edu/442/442-310/442-310.html
+- SuSanA/GIZ 2009. *Fertilisation with human urine* (vejledning). https://susana.org/_resources/documents/default/2-449-respta-2009-nutshell-guideline-2-fertilization-human-urine-de-en.pdf
+- Oregon State University Extension EB1926. Næringsindhold i græsafklip m.m. https://smallfarms.oregonstate.edu/sites/agscid7/files/eb1926e_1.pdf
+- SERA-17. *Drawdown of Soil Phosphorus by Crop Removal.* https://sera17.wordpress.ncsu.edu/?p=663
+- Washington State University Extension. *A Horse Owner's Guide to Good Stewardship.* Næringsindhold i hestegødning efter lagring. https://extension.wsu.edu/animalag/content/a-horse-owners-guide-to-good-stewardship
+- Aarhus Universitet 2026. *Normtal for husdyrgødning 2026/2027*, kapitel 1. Tabeller for heste (dybstrøelse) og høns, indhold pr. ton ab lager. https://pure.au.dk/ws/files/474974569/Kapitel_1_Normtal_for_husdyrg_dning_2026-2027_m._tabeller.pdf
 
 Note: Resten er generel faglig viden fra en samtale med Claude (28. oktober 2026). Den er ikke kildebelagt punkt for punkt.

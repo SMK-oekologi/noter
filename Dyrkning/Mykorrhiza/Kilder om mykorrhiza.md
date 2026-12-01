@@ -36,5 +36,11 @@ oprettet: 2026-11-03
 - Lu m.fl. 2023. *Arbuscular mycorrhizae influence raspberry growth and soil fertility under conventional and organic fertilization.* Frontiers in Microbiology 14. https://www.frontiersin.org/articles/10.3389/fmicb.2023.1083319/full
 - Trouvelot m.fl. 2015. *Arbuscular mycorrhiza symbiosis in viticulture: a review.* Agronomy for Sustainable Development 35: 1449–1467. https://link.springer.com/10.1007/s13593-015-0329-7
 - Khaosaad m.fl. 2006. *Arbuscular mycorrhiza alter the concentration of essential oils in oregano (Origanum sp., Lamiaceae).* Mycorrhiza 16: 443–446. https://link.springer.com/article/10.1007/s00572-006-0062-9
+- Hefner, Sradnick & Heistermann 2026. *Cabbage and celeriac yields were preserved by strip-tillage with rye mulch but reduced by clover living mulch …* Plant and Soil. https://doi.org/10.1007/s11104-026-08491-x (pressemeddelelse: https://idw-online.de/en/news869662)
+- NDSU Oakes Irrigation Research Site 2005. *Living mulches intercropped in vegetables.* https://www.ag.ndsu.edu/oakes/2005Report/lmcbcrsc05rpt.htm
+- SEGES/Landbrugsinfo. *IPM-værktøjskasse: vinterrug* (hybrid- og populationssorter, egen udsæd). https://www.landbrugsinfo.dk/-/media/landbrugsinfo/public/a/e/2/ipm_vaerktoejskasse_vinterrug.pdf
+- Økologiske landsforsøg 2001–2006, udbytte i vintersæd (rug 49–61 hkg/ha). https://core.ac.uk/download/10925862.pdf
+- Fødevarestyrelsen 2022. *Slutrapport: meldrøjer og meldrøjealkaloider 2021.* https://foedevarestyrelsen.dk/Media/638367746397235604/Slutrapport%20-%20meldr%c3%b8jer%20og%20meldr%c3%b8jealkaloider%202021%20-%2021-07-2022.pdf
+- Pedersen 2022. *Ugens efterafgrøde: Honningurt.* FRDK (Foreningen for Reduceret Jordbearbejdning i Danmark). Praktikerartikel uden kildehenvisninger. https://frdk.dk/honningurt/
 
 Note: Resten er generel faglig viden fra en samtale med Claude (28. oktober 2026). Den er ikke kildebelagt punkt for punkt.

@@ -19,4 +19,16 @@ oprettet: 2026-11-03
 - **Pas på:** Den hæmmer spiringen af små frø i et par uger. Brug udplantningsplanter i de bede.
 - God i blanding med [[Vintervikke]].
 
+## Egen såsæd
+Man kan let dyrke sin egen rug til efterafgrøden.
+
+- **Det skal ikke være i kålbedet.** Rug til kerner sås i september–oktober og høstes sidst i juli eller i august. Hvis den står i kålbedet, bliver den 1,5–2 m høj i juni og skygger og konkurrerer med kålen hele sæsonen. Dyrk den i stedet i en lille stribe for sig, fx langs en kant eller et espalier.
+- **Der skal ikke meget til.** Økologisk vinterrug gav 49–61 hkg pr. ha i danske forsøg (Økologiske landsforsøg 2001–2006). Det svarer til ca. 500–600 g kerner pr. m². I en have med fugle og spild kan man regne med lidt mindre. Med 15–20 g pr. m² til efterafgrøde giver **1 m² rug såsæd til omkring 15–30 m²**.
+- **Brug en populationssort, ikke en hybridsort.** Hybridsorter mister deres fordel i næste generation (Landbrugsinfo). De fleste moderne rugsorter i Danmark er hybrider. Rug bestøves med vinden, så en populationssort kan formere sig selv år efter år. Kerner fra helsekostbutikken kan være begge dele.
+- **Hold øje med meldrøjer.** Det er en svamp, der især angriber rug og danner sorte, hornformede korn i akset. De indeholder alkaloider, der er giftige for mennesker og dyr (Fødevarestyrelsen). Pluk dem fra, især hvis kernerne også skal spises.
+- **Beskyt mod fugle** med et net over striben de sidste uger før høst.
+
+### Rug i kålbedet som efterafgrøde
+Kål danner ikke mykorrhiza, så et kålbed er et hul for svampen. Så rug mellem kålplanterne i slutningen af august eller i september. Så står den vinteren over og holder svampen i live til næste års afgrøde, uden at genere kålen. Se også [[Intercropping og levende bunddække#Alternativer til hvidkløver i kålbedet]].
+
 Se [[Efterafgrøder]]

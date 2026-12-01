@@ -42,5 +42,9 @@ oprettet: 2026-11-03
 - Økologiske landsforsøg 2001–2006, udbytte i vintersæd (rug 49–61 hkg/ha). https://core.ac.uk/download/10925862.pdf
 - Fødevarestyrelsen 2022. *Slutrapport: meldrøjer og meldrøjealkaloider 2021.* https://foedevarestyrelsen.dk/Media/638367746397235604/Slutrapport%20-%20meldr%c3%b8jer%20og%20meldr%c3%b8jealkaloider%202021%20-%2021-07-2022.pdf
 - Pedersen 2022. *Ugens efterafgrøde: Honningurt.* FRDK (Foreningen for Reduceret Jordbearbejdning i Danmark). Praktikerartikel uden kildehenvisninger. https://frdk.dk/honningurt/
+- SEGES/Landbrugsinfo. *Faktaark IPM: jordbårne skadegørere i landbrugsafgrøder* (kålbrok kan overleve ca. 18–20 år). https://www.landbrugsinfo.dk/-/media/landbrugsinfo/public/a/1/b/faktaark_ipm_jordbarne_skadegorere_i_landbrugsafgroder.pdf
+- Wallenhammar 1996. *Prevalence of Plasmodiophora brassicae in a spring oilseed rape growing area in central Sweden and factors influencing soil infestation levels.* Plant Pathology 45: 710–719. https://doi.org/10.1046/j.1365-3059.1996.d01-173.x (Halveringstid for hvilesporer ca. 3,6 år, citeret i bl.a. https://link.springer.com/article/10.1007/s10658-016-0906-x)
+- Peng, Lahlali, Hwang m.fl. 2014. *Crop rotation, cultivar resistance, and fungicides/biofungicides for managing clubroot (Plasmodiophora brassicae) on canola.* Canadian Journal of Plant Pathology 36: 99–112. https://doi.org/10.1080/07060661.2013.860398
+- Oregon State University. *Liming and clubroot control.* https://agsci.oregonstate.edu/oregon-vegetables/liming-and-clubroot-control-brassicas-handout-2013-veg-field-day
 
 Note: Resten er generel faglig viden fra en samtale med Claude (28. oktober 2026). Den er ikke kildebelagt punkt for punkt.

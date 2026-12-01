@@ -31,5 +31,10 @@ oprettet: 2026-11-03
 - SERA-17. *Drawdown of Soil Phosphorus by Crop Removal.* https://sera17.wordpress.ncsu.edu/?p=663
 - Washington State University Extension. *A Horse Owner's Guide to Good Stewardship.* Næringsindhold i hestegødning efter lagring. https://extension.wsu.edu/animalag/content/a-horse-owners-guide-to-good-stewardship
 - Aarhus Universitet 2026. *Normtal for husdyrgødning 2026/2027*, kapitel 1. Tabeller for heste (dybstrøelse) og høns, indhold pr. ton ab lager. https://pure.au.dk/ws/files/474974569/Kapitel_1_Normtal_for_husdyrg_dning_2026-2027_m._tabeller.pdf
+- Rasmussen 2021. *Mykorrhiza: vigtig, men nem at overse.* Videnblad 09.06-12, Videntjenesten, Københavns Universitet. Tabel over træers og buskes mykorrhizatype. https://videntjenesten.ku.dk/skov_og_natur/traemaaling_planlaegning_og_forvaltning/naturvaerdier/09.06-12/
+- Berdeni m.fl. 2018. *The effects of arbuscular mycorrhizal fungal colonisation on nutrient status, growth, productivity, and canker resistance of apple (Malus pumila).* Frontiers in Microbiology 9: 1461. https://www.frontiersin.org/articles/10.3389/fmicb.2018.01461/full
+- Lu m.fl. 2023. *Arbuscular mycorrhizae influence raspberry growth and soil fertility under conventional and organic fertilization.* Frontiers in Microbiology 14. https://www.frontiersin.org/articles/10.3389/fmicb.2023.1083319/full
+- Trouvelot m.fl. 2015. *Arbuscular mycorrhiza symbiosis in viticulture: a review.* Agronomy for Sustainable Development 35: 1449–1467. https://link.springer.com/10.1007/s13593-015-0329-7
+- Khaosaad m.fl. 2006. *Arbuscular mycorrhiza alter the concentration of essential oils in oregano (Origanum sp., Lamiaceae).* Mycorrhiza 16: 443–446. https://link.springer.com/article/10.1007/s00572-006-0062-9
 
 Note: Resten er generel faglig viden fra en samtale med Claude (28. oktober 2026). Den er ikke kildebelagt punkt for punkt.

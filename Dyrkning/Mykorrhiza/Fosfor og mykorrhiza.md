@@ -39,6 +39,13 @@ Næppe. Fosfor bliver næsten ikke vasket ud, så det er kun høsten, der fjerne
 
 (Det er grove overslag, men forskellen er stor nok til, at konklusionen holder.)
 
+### Haven som helhed og bedene er to forskellige ting
+Kompost af egne planter tilfører ikke nyt fosfor til **haven som helhed**. Den flytter kun det fosfor rundt, der allerede er der. Det, man spiser, forlader endda haven, så med egen kompost alene falder fosforet langsomt.
+
+I **køkkenhavebedene** kan fosforet derimod godt hobe sig op. Komposten samler fosfor fra hele haven, fx græsplæne, hæk, blade, stauder og ukrudt, og det ender typisk i et lille areal med grøntsager. Bedene får altså fosfor fra et meget større areal, end de selv afgiver. Det er en vigtig grund til, at gamle køkkenhaver ofte har høje fosfortal, selvom der kun er brugt "egen" kompost.
+
+Har bedene et højt fosfortal, kan en del af komposten i stedet lægges på græsplænen, under buske eller i hækken.
+
 ## Hvad man gør, hvis der er meget fosfor
 En [[Jordprøve]] viser, om der er et problem, men løser det ikke. Fosfor forsvinder næsten ikke af sig selv, så man kan ikke fjerne et overskud hurtigt. Man kan stoppe tilførslen, langsomt fjerne noget med høsten og hjælpe svampen så godt som muligt imens.
 
